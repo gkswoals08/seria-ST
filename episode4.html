@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>4화 : 새로운 시작</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'맑은 고딕', sans-serif;
+    background:#f5f7fa;
+}
+
+.scene{
+    display:none;
+    min-height:100vh;
+    padding:40px;
+    animation:fade .5s ease;
+}
+
+.scene.active{
+    display:block;
+}
+
+.story-box{
+    max-width:1000px;
+    margin:auto;
+    background:rgba(255,255,255,.95);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.home{
+    background:linear-gradient(180deg,#c7d2fe,#e0e7ff,#f8faff);
+}
+
+.mystery{
+    background:linear-gradient(180deg,#2d3748,#4a5568,#718096);
+}
+
+.classroom{
+    background:linear-gradient(180deg,#fff3cd,#fff8e6,#ffffff);
+}
+
+.cafe{
+    background:linear-gradient(180deg,#ffd6e0,#fff0f5,#ffffff);
+}
+
+.alley{
+    background:linear-gradient(180deg,#3a4a5c,#5c6b7d,#8a97a3);
+}
+
+.ending4{
+    background:linear-gradient(180deg,#e4e4ec,#f3f3f8,#ffffff);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+p{
+    line-height:1.9;
+    margin:12px 0;
+}
+
+b{
+    color:#2d4fff;
+}
+
+.flashback-insert{
+    border-left:3px solid #5c7cfa;
+    padding-left:18px;
+    margin:20px 0;
+    font-style:italic;
+    color:#444;
+}
+
+button{
+    margin-top:30px;
+    padding:12px 25px;
+    border:none;
+    border-radius:12px;
+    background:#5c7cfa;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+@keyframes fade{
+    from{ opacity:0; transform:translateY(20px); }
+    to{ opacity:1; transform:translateY(0); }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- 장면 1 : 새로운 시작 -->
+<section class="scene active home">
+
+<div class="story-box">
+
+<h1>4화 : 새로운 시작</h1>
+
+<p><b>한재희 :</b> ..........그럼 결국 그떄 우린 이미 싸웠었던 사이네....</p>
+<p><b>한재희 :</b> 둘다 친구의 죽음이후로 인간계에서 살게됬고</p>
+<p><b>세리아 :</b> 뭐 그렇네</p>
+<p><b>엔낭 :</b> (어떡하지 이제 이년들은 담담한데 나는 아닌데)</p>
+<p><b>한재희 :</b> 근데 뭐 그게중요한가?</p>
+<p><b>세리아 :</b> 어?</p>
+<p><b>한재희 :</b> 난 약속했거든 행복해지기로</p>
+<p><b>세리아 :</b> ............</p>
+<p><b>한재희 :</b> 친하게 지내자 천사</p>
+<p><b>세리아 :</b> ..........동의한적은없어....다만 싸우지 않는거야.....</p>
+<p><b>엔낭 :</b> (이년들은 왜 여기서 이러는거야...)</p>
+<p><b>한재희 :</b> 늦었다 슬슬가야지...갈께</p>
+<p><b>세리아 :</b> 응</p>
+<p><b>엔낭 :</b> 응</p>
+<p><b>한재희 :</b> 간다 우리 3일뒤 시험인거알지 ?? 기말고사준비잘해</p>
+<p><b>엔낭 :</b> 세리아 그럼 진짜 천사인거야?</p>
+<p><b>세리아 :</b> 응</p>
+<p><b>엔낭 :</b> 그럼 너네 말고도 다른종족이있어?</p>
+<p><b>세리아 :</b> 응 어딘가엔 마법사 아님 수인족 뭐 귀신 들 전부 있지 근데 보통 인간계에있는건 나랑 재희같은이유지</p>
+<p><b>엔낭 :</b> 스스로 오거나 쫒겨났거나?</p>
+<p><b>세리아 :</b> 응</p>
+<p><b>세리아 :</b> 왜?</p>
+<p><b>엔낭 :</b> 그냥</p>
+<p><b>세리아 :</b> 에휴 일단 자자 곧 시험이니까 자고일어나서 공부해야지!!</p>
+<p><b>엔낭 :</b> 잘자</p>
+<p><b>세리아 :</b> 응</p>
+
+<br>
+
+<div style="text-align:center;">
+<button onclick="nextScene()">그 시각 ▶</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- 장면 2 : 그 시각 -->
+<section class="scene mystery">
+
+<div class="story-box">
+
+<h1>그 시각...</h1>
+
+<p style="text-align:center;">-----------------------</p>
+<p style="text-align:center;">(그시각 ????)</p>
+<p style="text-align:center;">-----------------------</p>
+
+<br>
+
+<p>그시각 한재희 뭔가이상함을느낌 엔낭 집에서 나오는데 누군가 따라오는 기분</p>
+
+<p><b>한재희 :</b> 뭐지...</p>
+<p><b>??? :</b> ..........(따라다니다가 틀킨듯 나옴)</p>
+<p><b>한재희 :</b> 너는 ???? 너가 어떡해....</p>
+<p><b>??? :</b> 죽여버릴꺼야....</p>
+<p><b>한재희 :</b> 왜이래 야</p>
+<p><b>한재희 :</b> (낫을꺼내며)</p>
+<p><b>??? :</b> .............?</p>
+<p><b>한재희 :</b> 진정해 나도.... 너랑 같은 ??? 잖아 왜그래</p>
+<p><b>??? :</b> 뭐야 인간이 아니구나....</p>
+<p><b>한재희 :</b> 너 근데 어떡해지금 인간계에...????는 분명.....</p>
+<p><b>??? :</b> 사라지며</p>
+<p><b>한재희 :</b> 하.....돌겠네</p>
+<p><b>한재희 :</b> 세리아를 만나야 겠는데</p>
+
+<br>
+
+<div style="text-align:center;">
+<button onclick="nextScene()">세리아 방 ▶</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- 장면 3 : 세리아의 방 -->
+<section class="scene classroom">
+
+<div class="story-box">
+
+<h1>세리아의 방</h1>
+
+<p style="text-align:center;">-----------------------</p>
+<p style="text-align:center;">(엔낭 집 2층 세리아방 창문)</p>
+<p style="text-align:center;">-----------------------</p>
+
+<br>
+
+<p><b>한재희 :</b> 똑똑 야</p>
+<p><b>세리아 :</b> .......?</p>
+<p><b>한재희 :</b> 문열어봐</p>
+<p><b>세리아 :</b> 하...미친년아 지금시간이 4시야 ㅆ</p>
+<p><b>한재희 :</b> 심각해서</p>
+<p><b>세리아 :</b> 뭔데 뭐 보면 안될꺼라도 봄?</p>
+<p><b>한재희 :</b> 그게 ???? 을 봤어</p>
+<p><b>세리아 :</b> 뭐? 그럴일없어 분명 모두...</p>
+<p><b>한재희 :</b> 근데 엔낭을 노리는듯했어 분명 인간한테 뭔가있어</p>
+<p><b>한재희 :</b> 당분간은 좀지켜야 할듯?</p>
+<p><b>세리아 :</b> 하...머리야</p>
+<p><b>한재희 :</b> 일단 엔낭한테는 비밀로해 불안해한다...</p>
+<p><b>세리아 :</b> 그래</p>
+<p><b>한재희 :</b> 일단 난 다시간다 ㅃ2</p>
+
+<br>
+
+<p>다음날 엔낭과 세리아는 공부하는중 인간세계에서 시험은 중요했다 뭐 사실 한재희는 관심없어하지만</p>
+
+<p><b>세리아 :</b> ax² + bx + c = 0 (단, a ≠ 0)일 때 2a 분의 - 플마 루트 b² - 4ac</p>
+
+<p><b>세리아 :</b> 이차함수 F(x) = x² -4x + 1 의 그래프와 직선 y = 2x + k가 서로 다른 두 점에서 만난다.
+두 만나는 점의 x 좌표의 차이가 4일 때, 상수 k의 값을 구하면....</p>
+
+<p><b>세리아 :</b><br>
+6² -4 (1-k) = 16<br>
+36 - 4 + 4k=16<br>
+4k=16<br>
+k=16</p>
+
+<p><b>세리아 :</b> 정답은 k = -4 구나....</p>
+
+<p><b>세리아 :</b> (계속 공부중)</p>
+
+<p><b>엔낭 :</b> 다음은 윤동주 시인의 &lt;서시&gt; 중 일부입니다. 밑줄 친 '잎새'가 의미하는 바로 가장 적절한 것은?</p>
+
+<p>죽는 날까지 하늘을 우러러한<br>
+점 부끄럼이 없기를,<br>
+잎새에 이는 바람에도<br>
+나는 괴로워했다.</p>
+
+<p>① 화자가 사랑하는 아름다운 자연물<br>
+② 화자의 마음을 흔드는 사소한 시련이나 내면의 갈등<br>
+③ 전쟁으로 인해 상처받은 우리 민족의 모습</p>
+
+<p><b>엔낭 :</b> 음.....이러한 상황에서 아주 살랑거리는 작은 바람인 '잎새에 이는 바람'에도 괴로워했다는 것은, 아주 사소한 잘못이나 내면의 작은 흔들림(갈등)에도 스스로 엄격하게 반성하고 고뇌했음을 뜻하니까 정답은</p>
+
+<p><b>엔낭 :</b> 2번이야</p>
+
+<p><b>엔낭 :</b> (계속공부중)</p>
+
+<p>그렇게 3일이지났다 시험시간이 다가왔다 다들 열심히 공부한거같다</p>
+
+<p>시험시작 국어 영어 수학 코딩 보안</p>
+
+<p>국어 는 엔낭이<br>
+수학은 세리아가<br>
+코딩은 재희가</p>
+
+<p>평소 잘보기에 상관없었다</p>
+
+<br>
+
+<div style="text-align:center;">
+<button onclick="nextScene()">뒷풀이 ▶</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- 장면 4 : 뒷풀이 -->
+<section class="scene cafe">
+
+<div class="story-box">
+
+<h1>뒷풀이</h1>
+
+<p style="text-align:center;">-----------------------</p>
+<p style="text-align:center;">(뒷풀이)</p>
+<p style="text-align:center;">-----------------------</p>
+
+<br>
+
+<p><b>엔낭 :</b> 으아 그래도 국어 95에 수학 90 나머지 대충 70</p>
+<p><b>한재희 :</b> 어...잘봤넹...나는 코딩쪽만 100이고 나머지는 대충 60인데</p>
+<p><b>엔낭 :</b> 세리아 너는?</p>
+<p><b>세리아 :</b> 나? 수학 100 이고 나머지는 재희랑비슷해</p>
+<p><b>엔낭 :</b> 뭐야 니들 하나만 공부했어?</p>
+<p><b>한재희 :</b> 뭔지 몰랐지...시험이 처음인걸</p>
+<p><b>세리아 :</b> ............</p>
+<p><b>엔낭 :</b> 아하</p>
+<p><b>세리아 :</b> .......</p>
+<p><b>엔낭 :</b> 세리아</p>
+<p><b>세리아 :</b> ....어? 어 응....왜?</p>
+<p><b>엔낭 :</b> 무슨생각해?</p>
+<p><b>세리아 :</b> 그냥 그런게있어</p>
+<p><b>엔낭 :</b> 응 그래</p>
+<p><b>한재희 :</b> 모르겠다 야 맛있는거나 먹자 고고</p>
+<p><b>엔낭 :</b> 그래 !</p>
+<p><b>세리아 :</b> ????.....신경쓰여....</p>
+<p><b>세리아 :</b> 재희는 관심없나....</p>
+<p><b>엔낭 :</b> ㅋㅋㅋㅋ</p>
+<p><b>한재희 :</b> 야 세리아 ~ 빨리와</p>
+<p><b>엔낭 :</b> 그니까</p>
+<p><b>세리아 :</b> 에휴...(생각을 안하고 사나...)</p>
+<p><b>세리아 :</b> 그래</p>
+<p><b>엔낭 :</b> .......</p>
+<p><b>한재희 :</b> 근데 우리 뭐먹어?</p>
+<p><b>세리아 :</b> 그렇게?</p>
+<p><b>한재희 :</b> 그럼 토마토파스타 먹자</p>
+<p><b>엔낭 :</b> 좋아</p>
+<p><b>세리아 :</b> 나토마토 못먹는데?</p>
+<p><b>한재희 :</b> 알아</p>
+<p><b>세리아 :</b> ....?(죽일까)</p>
+<p><b>한재희 :</b> 장난장난</p>
+<p><b>세리아 :</b> 샤브샤브 먹자</p>
+<p><b>엔낭 :</b> 그랭</p>
+<p><b>한재희 :</b> 좋아</p>
+
+<p>다먹은후 디져트 카페</p>
+
+<p><b>한재희 :</b> 여긴뭐야...</p>
+<p><b>엔낭 :</b> 내가 자주 오는 카페</p>
+<p><b>세리아 :</b> .........</p>
+<p><b>엔낭 :</b> 나는 말차랑 케익이랑 스므디랑...</p>
+<p><b>한재희 :</b> 나는.... 그냥 아이스티..</p>
+<p><b>세리아 :</b> .....암거나.....</p>
+<p><b>엔낭 :</b> (계산중)</p>
+<p><b>세리아 :</b> .............</p>
+<p><b>한재희 :</b> 야 뭔 생각 하냐?</p>
+<p><b>세리아 :</b> 별거아냐</p>
+<p><b>한재희 :</b> .....음...</p>
+<p><b>엔낭 :</b> ㅎㅎ...</p>
+<p><b>한재희 :</b> (다같이 집으로가는중 무언갈발견)....야 그...먼져가봐...(어딘가로뛰어감)</p>
+<p><b>엔낭 :</b> ......?</p>
+<p><b>한재희 :</b> (뒷골목)</p>
+
+<br>
+
+<div style="text-align:center;">
+<button onclick="nextScene()">뒷골목 ▶</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- 장면 5 : 뒷골목 -->
+<section class="scene alley">
+
+<div class="story-box">
+
+<h1>뒷골목</h1>
+
+<p style="text-align:center;">-----------------------</p>
+<p style="text-align:center;">(뒷골목)</p>
+<p style="text-align:center;">-----------------------</p>
+
+<br>
+
+<p><b>한재희 :</b> 숨지말고 나오지?</p>
+<p><b>셀리나 :</b> .......</p>
+<p><b>한재희 :</b> 너 인간노리고 온거지?</p>
+<p><b>한재희 :</b> 너 뭐하는건데 (낫을꺼내며)</p>
+<p><b>셀리나 :</b> 인간떄문에 우리 종족이....죽여버리겠어</p>
+<p><b>한재희 :</b> 여우수인...</p>
+<p><b>셀리나 :</b> 니들도 인간아니잖아 왜그러는데</p>
+<p><b>한재희 :</b> 이젠 친구라서 지켜야겠다</p>
+<p><b>세리아 :</b> ㅋㅋㅋㅋ뭐라냐 힘도없으면서</p>
+<p><b>한재희 :</b> ....? 엔낭은</p>
+<p><b>세리아 :</b> 집에 박아둠</p>
+<p><b>셀리나 :</b> ......</p>
+<p><b>세리아 :</b> 저게 니가 저번에 말한 여우수인이구나</p>
+<p><b>한재희 :</b> 응...</p>
+
+<p>3일전....</p>
+
+<div class="flashback-insert">
+
+<p><b>한재희 :</b> 뭐지...</p>
+<p><b>셀리나 :</b> ..........(따라다니다가 틀킨듯 나옴)</p>
+<p><b>한재희 :</b> 너는 여우수인? 너가 어떡해....</p>
+<p><b>셀리나 :</b> 죽여버릴꺼야....</p>
+<p><b>한재희 :</b> 왜이래 야</p>
+<p><b>한재희 :</b> (낫을꺼내며)</p>
+<p><b>셀리나 :</b> .............?</p>
+<p><b>한재희 :</b> 진정해 나도.... 너랑 같은 이종족 잖아 왜그래</p>
+<p><b>셀리나 :</b> 뭐야 인간이 아니구나....</p>
+<p><b>한재희 :</b> 너 근데 어떡해지금 인간계에...여우수인 는 분명.....</p>
+<p><b>셀리나 :</b> 사라지며</p>
+
+</div>
+
+<p><b>한재희 :</b> 흠...</p>
+<p><b>셀리나 :</b> 니들도 알잖아 인간이 얼마나 더러운지</p>
+<p><b>세리아 :</b> 응</p>
+<p><b>한재희 :</b> 그래도 모든인간이그런건아니야 너가 인간한테 무슨짓을당했는지는 알어 그래...ㄷ..ㅗ</p>
+<p><b>셀리나 :</b> 닥쳐 니들이뭘알어 내과거를 죽어</p>
+<p><b>한재희 :</b> 으윽 (못피하고 맞음)</p>
+<p><b>세리아 :</b> (검을들며)</p>
+
+<p>셀리나랑 싸우는중 뭐 결과는 뻔했다</p>
+
+<p><b>셀리나 :</b> (기절)</p>
+<p><b>한재희 :</b> 아파라...</p>
+<p><b>세리아 :</b> 으휴 ㅈㄴ 약골들</p>
+<p><b>한재희 :</b> 야 너무하잖아</p>
+<p><b>한재희 :</b> 근데 얘는 어케?</p>
+<p><b>셀리나 :</b> ..........</p>
+<p><b>세리아 :</b> 그러게.....</p>
+<p><b>한재희 :</b> 응? 뭐야 어디갔어</p>
+<p><b>셀리나 :</b> (사라짐)</p>
+<p><b>세리아 :</b> (.......?)</p>
+<p><b>한재희 :</b> 뭐지</p>
+<p><b>세리아 :</b> ....?</p>
+
+<p>그때 누군가 걸어오는데</p>
+
+<p><b>??? :</b> 야</p>
+
+<br>
+
+<div style="text-align:center;">
+<button onclick="nextScene()">마지막 ▶</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- 장면 6 : 엔딩 -->
+<section class="scene ending4">
+
+<div class="story-box">
+
+<p style="text-align:center;">-----------------------</p>
+
+<h1>4화 끝</h1>
+
+<p style="text-align:center;">-----------------------</p>
+
+<br>
+
+<p style="text-align:center;">다음 이야기...</p>
+
+<p style="text-align:center;">5화 「???」</p>
+
+<br>
+
+<div style="text-align:center;">
+<button onclick="location.href='episode5.html'">5화 ▶</button>
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+let current = 0;
+
+const scenes = document.querySelectorAll(".scene");
+
+function nextScene(){
+
+    scenes[current].classList.remove("active");
+
+    current++;
+
+    if(current < scenes.length){
+
+        scenes[current].classList.add("active");
+
+        window.scrollTo({
+            top:0,
+            behavior:"smooth"
+        });
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
